@@ -19771,6 +19771,7 @@ internal sealed class AppBridge : IArmorEditorBridge, IAppBridge, IFxWorkshopBri
 	public async Task<AppUpdateInfoDto> AppUpdateCheckAsync()
 	{
 		string current = GetCurrentAppVersion();
+		return new AppUpdateInfoDto(UpdateAvailable: false, Required: false, current, null, null, null, null, null, null);
 		TryPurgeStaleUpdateArtifacts(current);
 		PingAppVersion(current);
 		try
