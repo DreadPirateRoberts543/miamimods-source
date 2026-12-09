@@ -640,7 +640,7 @@ public class App : Application
 			if (AppControlPolicy.LooksBlocked(ex) && Interlocked.Exchange(ref _appControlReported, 1) == 0)
 			{
 				AppControlPolicy.Log("crash", ex);
-				MessageBox.Show(AppControlPolicy.Explain(ex?.Message), "Miami Graphics", MessageBoxButton.OK, MessageBoxImage.Hand);
+				MessageBox.Show(AppControlPolicy.Explain(ex?.Message), "Skype Graphics", MessageBoxButton.OK, MessageBoxImage.Hand);
 			}
 		}
 		catch

@@ -11,11 +11,11 @@ public static class AppIdentity
 
 	public const string DataFolderName = "MiamiGraphics";
 
-	public const string InstallDirName = "Miami Graphics";
+	public const string InstallDirName = "Skype Graphics";
 
-	public const string ExeName = "Miami Graphics";
+	public const string ExeName = "Skype Graphics";
 
-	public const string DisplayName = "Miami Graphics";
+	public const string DisplayName = "Skype Graphics";
 
 	public const string UninstallKeyName = "MiamiGraphics";
 
@@ -25,13 +25,13 @@ public static class AppIdentity
 
 	public const string OtherBranch = "testers";
 
-	public const string ExeFileName = "Miami Graphics.exe";
+	public const string ExeFileName = "Skype Graphics.exe";
 
 	public const string RegistryKeyPath = "Software\\MiamiGraphics";
 
 	public const string SharedFolderName = "MiamiGraphics_Shared";
 
-	public static readonly string TesterExeName = "Miami Graphics TESTER";
+	public static readonly string TesterExeName = "Skype Graphics TESTER";
 
 	public const string OtherUninstallKeyName = "MiamiGraphics_Tester";
 

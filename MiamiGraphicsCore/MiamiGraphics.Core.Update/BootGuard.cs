@@ -107,7 +107,7 @@ public static class BootGuard
 			{
 				log("откат не полный: " + text);
 			}
-			TryLaunch(Path.Combine(appDir, "Miami Graphics.exe"), log);
+			TryLaunch(Path.Combine(appDir, "Skype Graphics.exe"), log);
 			try
 			{
 				notifyRolledBack?.Invoke(toVersion, fromVersion);

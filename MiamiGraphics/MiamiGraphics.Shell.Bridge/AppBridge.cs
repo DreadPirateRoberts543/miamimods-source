@@ -19343,7 +19343,8 @@ internal sealed class AppBridge : IArmorEditorBridge, IAppBridge, IFxWorkshopBri
 	{
 		if (userId == "guest")
 		{
-			return new UserProfileDto("guest", "Guest", null, "Guest", null, DateTime.UtcNow);
+			(string, string) tuple = GuestIdentity.Load();
+			return new UserProfileDto(tuple.Item1, tuple.Item2, null, "Guest", null, DateTime.UtcNow);
 		}
 		try
 		{
@@ -19356,8 +19357,24 @@ internal sealed class AppBridge : IArmorEditorBridge, IAppBridge, IFxWorkshopBri
 		}
 	}
 
+	public Task<GuestIdentityDto> GuestIdentityGetAsync()
+	{
+		return Task.FromResult(new GuestIdentityDto(GuestIdentity.Load().Item1, GuestIdentity.Load().Item2));
+	}
+
+	public Task<GuestIdentityDto> GuestIdentitySetAsync(string uid, string username)
+	{
+		(string, string) tuple = GuestIdentity.Save(uid, username);
+		return Task.FromResult(new GuestIdentityDto(tuple.Item1, tuple.Item2));
+	}
+
 	public async Task<UserProfileDto> UpdateUserProfileAsync(string userId, string username, string? avatarUrl)
 	{
+		if (userId == "guest")
+		{
+			(string, string) tuple = GuestIdentity.Save("guest", username);
+			return new UserProfileDto(tuple.Item1, tuple.Item2, null, "Guest", avatarUrl, DateTime.UtcNow);
+		}
 		try
 		{
 			return ToProfileDto(await _userRepo.UpdateProfileAsync(userId, username, avatarUrl));
@@ -82280,7 +82297,7 @@ internal sealed class AppBridge : IArmorEditorBridge, IAppBridge, IFxWorkshopBri
 		StringBuilder stringBuilder = sb;
 		StringBuilder stringBuilder2 = stringBuilder;
 		StringBuilder.AppendInterpolatedStringHandler handler = new StringBuilder.AppendInterpolatedStringHandler(23, 3, stringBuilder);
-		handler.AppendLiteral("Miami Graphics: ");
+		handler.AppendLiteral("Skype Graphics: ");
 		handler.AppendFormatted(await GetAppVersionAsync());
 		handler.AppendLiteral(" ");
 		handler.AppendFormatted("обычная");

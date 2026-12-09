@@ -453,7 +453,7 @@ public static class OwnDlcWriter
 		{
 			Rpf7Entry.FromBytes("content.xml", ContentXml(pack, parts)),
 			Rpf7Entry.FromBytes("setup2.xml", Setup2Xml(pack)),
-			Rpf7Entry.FromBytes("miami_dlc_host.json", Encoding.UTF8.GetBytes("{\"product\":\"Miami Graphics\",\"pack\":\"" + pack.Name + "\",\"schema\":1}"))
+			Rpf7Entry.FromBytes("miami_dlc_host.json", Encoding.UTF8.GetBytes("{\"product\":\"Skype Graphics\",\"pack\":\"" + pack.Name + "\",\"schema\":1}"))
 		};
 		string text = Path.Combine(dir, "x64");
 		Directory.CreateDirectory(text);

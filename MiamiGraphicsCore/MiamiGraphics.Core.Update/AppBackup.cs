@@ -41,7 +41,7 @@ public static class AppBackup
 	{
 		try
 		{
-			string text = Path.Combine(appDir, "Miami Graphics.dll");
+			string text = Path.Combine(appDir, "Skype Graphics.dll");
 			if (!File.Exists(text))
 			{
 				return "";

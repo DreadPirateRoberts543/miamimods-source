@@ -25,7 +25,7 @@ public static class ElevatedFolders
 
 	public const string SetupExeName = "Miami Setup.exe";
 
-	public const string InstallDirName = "Miami Graphics";
+	public const string InstallDirName = "Skype Graphics";
 
 	private static readonly ConcurrentDictionary<string, DateTime> _deepVerified = new ConcurrentDictionary<string, DateTime>(StringComparer.OrdinalIgnoreCase);
 
@@ -60,9 +60,9 @@ public static class ElevatedFolders
 				reason = "app\\ лежит в корне диска";
 				return null;
 			}
-			if (!string.Equals(Path.GetFileName(directoryName2), "Miami Graphics", StringComparison.OrdinalIgnoreCase))
+			if (!string.Equals(Path.GetFileName(directoryName2), "Skype Graphics", StringComparison.OrdinalIgnoreCase))
 			{
-				reason = "корень называется не «Miami Graphics»";
+				reason = "корень называется не «Skype Graphics»";
 				return null;
 			}
 			if (!File.Exists(Path.Combine(directoryName2, "Miami Setup.exe")))

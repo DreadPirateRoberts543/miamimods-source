@@ -224,7 +224,7 @@ public sealed class DeltaUpdater
 				}
 			}
 			await File.WriteAllLinesAsync(Path.Combine(staging, "__delete.txt"), deletes, ct).ConfigureAwait(continueOnCapturedContext: false);
-			string exePath = Process.GetCurrentProcess().MainModule?.FileName ?? Path.Combine(appDir, "Miami Graphics.exe");
+			string exePath = Process.GetCurrentProcess().MainModule?.FileName ?? Path.Combine(appDir, "Skype Graphics.exe");
 			string fromVersion = AppBackup.ReadAppVersion(appDir);
 			string text4 = AppBackup.Create(appDir, (string m) =>
 			{
@@ -467,7 +467,7 @@ public sealed class DeltaUpdater
 
 	private static void StartBootWatcher(string appDir, string toVersion, string fromVersion, int? newPid, DateTime trialStartUtc)
 	{
-		string text = Path.Combine(AppBackup.PrevDirFor(appDir), "Miami Graphics.exe");
+		string text = Path.Combine(AppBackup.PrevDirFor(appDir), "Skype Graphics.exe");
 		try
 		{
 			if (!File.Exists(text))

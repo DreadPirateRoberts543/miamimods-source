@@ -31,7 +31,7 @@ public sealed class ProcessBootProbe : IBootProbe, IDisposable
 
 	public ProcessBootProbe(string appDir, int? pid, string? bootOkPath = null)
 	{
-		_exePath = Path.GetFullPath(Path.Combine(appDir, "Miami Graphics.exe"));
+		_exePath = Path.GetFullPath(Path.Combine(appDir, "Skype Graphics.exe"));
 		_bootOkPath = bootOkPath;
 		if (!pid.HasValue)
 		{
@@ -130,7 +130,7 @@ public sealed class ProcessBootProbe : IBootProbe, IDisposable
 	private IEnumerable<Process> NewVersionProcesses()
 	{
 		int self = Environment.ProcessId;
-		Process[] processesByName = Process.GetProcessesByName("Miami Graphics");
+		Process[] processesByName = Process.GetProcessesByName("Skype Graphics");
 		foreach (Process process in processesByName)
 		{
 			string text = null;

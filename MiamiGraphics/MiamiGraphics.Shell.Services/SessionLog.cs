@@ -49,7 +49,7 @@ public static class SessionLog
 			StringBuilder stringBuilder = new StringBuilder();
 			StringBuilder stringBuilder2 = stringBuilder.Append('\n').AppendLine("==================================================================");
 			StringBuilder.AppendInterpolatedStringHandler handler = new StringBuilder.AppendInterpolatedStringHandler(33, 1, stringBuilder2);
-			handler.AppendLiteral("  SESSION START   Skype Mods ");
+			handler.AppendLiteral("  SESSION START   Skype Graphics ");
 			handler.AppendFormatted(value);
 			StringBuilder stringBuilder3 = stringBuilder2.AppendLine(ref handler);
 			stringBuilder3.AppendLine("  author    : https://t.me/elementsofacrime");

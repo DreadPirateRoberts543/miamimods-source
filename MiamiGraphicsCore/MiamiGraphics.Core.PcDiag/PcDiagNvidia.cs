@@ -171,7 +171,7 @@ public static class PcDiagNvidia
 
 	public sealed record ProfileState(bool AppBound, uint?[] CurrentValues);
 
-	public const string ProfileName = "Miami Graphics - GTA V";
+	public const string ProfileName = "Skype Graphics - GTA V";
 
 	public const string AppName = "gta5.exe";
 
@@ -270,7 +270,7 @@ public static class PcDiagNvidia
 		else
 		{
 			dictionary["created"] = "1";
-			NvdrsProfile profile2 = NvdrsProfile.Create("Miami Graphics - GTA V");
+			NvdrsProfile profile2 = NvdrsProfile.Create("Skype Graphics - GTA V");
 			Check(Fn<CreateProfileDel>(3424084072u)(drsSession.Handle, ref profile2, out profile), "CreateProfile");
 			NvdrsApplication app2 = NvdrsApplication.Create("gta5.exe");
 			Check(Fn<CreateApplicationDel>(1128770014u)(drsSession.Handle, profile, ref app2), "CreateApplication");
@@ -325,7 +325,7 @@ public static class PcDiagNvidia
 		using DrsSession drsSession = new DrsSession();
 		if (prev.TryGetValue("created", out string value) && value == "1")
 		{
-			if (Fn<FindProfileByNameDel>(2118818315u)(drsSession.Handle, "Miami Graphics - GTA V", out var profile) == 0)
+			if (Fn<FindProfileByNameDel>(2118818315u)(drsSession.Handle, "Skype Graphics - GTA V", out var profile) == 0)
 			{
 				Check(Fn<DeleteProfileDel>(386478598u)(drsSession.Handle, profile), "DeleteProfile");
 				Check(Fn<SaveSettingsDel>(4240211476u)(drsSession.Handle), "SaveSettings");

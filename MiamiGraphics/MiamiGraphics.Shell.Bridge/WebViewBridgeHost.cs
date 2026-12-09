@@ -607,6 +607,13 @@ internal sealed class WebViewBridgeHost
 				string userId = payload?.GetProperty("userId").GetString() ?? throw new ArgumentException("userId required");
 				return await _bridge.GetUserProfileAsync(userId);
 			},
+			["guestIdentityGet"] = async (JsonElement? _) => await _bridge.GuestIdentityGetAsync(),
+			["guestIdentitySet"] = async (JsonElement? payload) =>
+			{
+				string uid = payload?.GetProperty("uid").GetString() ?? string.Empty;
+				string username = payload?.GetProperty("username").GetString() ?? string.Empty;
+				return await _bridge.GuestIdentitySetAsync(uid, username);
+			},
 			["updateUserProfile"] = async (JsonElement? payload) =>
 			{
 				if (!payload.HasValue)

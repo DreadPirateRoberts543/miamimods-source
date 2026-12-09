@@ -53,7 +53,7 @@ internal static class Program
 		}
 		if (text == null || text2 == null)
 		{
-			Console.Error.WriteLine("MiamiCore: исполнитель ядра Miami Graphics запускается только лаунчером");
+			Console.Error.WriteLine("MiamiCore: исполнитель ядра Skype Graphics запускается только лаунчером");
 			return 2;
 		}
 		SetErrorMode(32771u);

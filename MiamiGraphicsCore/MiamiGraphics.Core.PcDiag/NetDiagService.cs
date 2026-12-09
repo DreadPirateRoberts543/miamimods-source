@@ -187,8 +187,8 @@ public static class NetDiagService
 		{
 			list.Add(new NetPingTarget("gateway", Loc.T("pcdiag.netTarget.router"), gateway));
 		}
-		list.Add(new NetPingTarget("mg-ru", "Miami Graphics | RU", "ru.miamigraphicsstorage.uk"));
-		list.Add(new NetPingTarget("mg-eu", "Miami Graphics | EU", "146.103.42.63"));
+		list.Add(new NetPingTarget("mg-ru", "Skype Graphics | RU", "ru.miamigraphicsstorage.uk"));
+		list.Add(new NetPingTarget("mg-eu", "Skype Graphics | EU", "146.103.42.63"));
 		list.Add(new NetPingTarget("rockstar", "Rockstar Games", "prod.cloud.rockstargames.com"));
 		list.Add(new NetPingTarget("discord", "Discord", "discord.com"));
 		list.Add(new NetPingTarget("cloudflare", "Cloudflare DNS", "1.1.1.1"));

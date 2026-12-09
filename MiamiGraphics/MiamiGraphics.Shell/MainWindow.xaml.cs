@@ -892,7 +892,7 @@ public partial class MainWindow : Window, IComponentConnector
 			string text2 = ((!string.IsNullOrWhiteSpace(text)) ? text.Split('+')[0] : executingAssembly.GetName().Version?.ToString(3));
 			if (!string.IsNullOrWhiteSpace(text2))
 			{
-				SplashVersion.Text = "SKYPE MODS  |  V" + text2;
+				SplashVersion.Text = "SKYPE GRAPHICS  |  V" + text2;
 			}
 		}
 		catch
@@ -1139,7 +1139,7 @@ public partial class MainWindow : Window, IComponentConnector
 			}
 			catch (Exception)
 			{
-				MessageBox.Show(Loc.T("dialog.closeBlockedCriticalOp"), "Miami Graphics", MessageBoxButton.OK, MessageBoxImage.Exclamation);
+				MessageBox.Show(Loc.T("dialog.closeBlockedCriticalOp"), "Skype Graphics", MessageBoxButton.OK, MessageBoxImage.Exclamation);
 				return;
 			}
 		}
@@ -1298,7 +1298,7 @@ public partial class MainWindow : Window, IComponentConnector
 			SetSplashStatus(Loc.T("progress.splash.repairingWebView2"));
 			if (!(await TryRepairWebView2RuntimeAsync(ex, SetSplashStatus)))
 			{
-				MessageBox.Show(Loc.T("dialog.webView2StartFailedReinstall", ("error", ex.Message)), "Miami Graphics", MessageBoxButton.OK, MessageBoxImage.Hand);
+				MessageBox.Show(Loc.T("dialog.webView2StartFailedReinstall", ("error", ex.Message)), "Skype Graphics", MessageBoxButton.OK, MessageBoxImage.Hand);
 				Close();
 				return;
 			}
@@ -1310,7 +1310,7 @@ public partial class MainWindow : Window, IComponentConnector
 			catch (Exception ex2)
 			{
 				SessionLog.Error("wv2", "retry after repair failed", ex2);
-				MessageBox.Show(Loc.T("dialog.webView2StartFailedRunAsAdmin", ("error", ex2.Message)), "Miami Graphics", MessageBoxButton.OK, MessageBoxImage.Hand);
+				MessageBox.Show(Loc.T("dialog.webView2StartFailedRunAsAdmin", ("error", ex2.Message)), "Skype Graphics", MessageBoxButton.OK, MessageBoxImage.Hand);
 				Close();
 				return;
 			}
@@ -1639,7 +1639,7 @@ public partial class MainWindow : Window, IComponentConnector
 		await RegisterPartnerScriptAsync();
 		if (DevMode.Enabled)
 		{
-			Title = "Miami Graphics - DEV";
+			Title = "Skype Graphics - DEV";
 			WebView.CoreWebView2.Navigate("http://localhost:5173");
 			return;
 		}
@@ -2638,7 +2638,7 @@ public partial class MainWindow : Window, IComponentConnector
 		string value3 = H(Loc.T("dialog.brokenInstall.cause"));
 		string value4 = H(Loc.T("dialog.brokenInstall.fixLabel"));
 		string value5 = H(Loc.T("dialog.brokenInstall.fixSteps"));
-		return $"<!doctype html>\r\n<html lang=\"{value}\">\r\n<head>\r\n<meta charset=\"utf-8\">\r\n<title>Miami Graphics - {value2}</title>\r\n<style>\r\nhtml, body {{ margin:0; padding:0; height:100%; background:#06030d; color:#fafafa; font-family: 'Segoe UI', system-ui, sans-serif; }}\r\n.wrap {{ display:flex; align-items:center; justify-content:center; height:100%; }}\r\n.card {{ max-width:600px; padding:32px; border:1px solid rgba(203,119,239,0.25); border-radius:16px; background:rgba(139,36,200,0.06); }}\r\nh1 {{ margin:0 0 12px; font-size:20px; font-weight:600; letter-spacing:0.04em; }}\r\np {{ margin:0 0 10px; color:#c9c2d4; line-height:1.55; }}\r\n.files {{ margin-top:16px; font-family:Consolas,monospace; font-size:11px; color:#7d7392; line-height:1.6; }}\r\n</style>\r\n</head>\r\n<body>\r\n<div class=\"wrap\"><div class=\"card\">\r\n<h1>{value2}</h1>\r\n<p>{value3}</p>\r\n<p><b>{value4}</b> {value5}</p>\r\n<div class=\"files\">{text}</div>\r\n</div></div>\r\n</body>\r\n</html>";
+		return $"<!doctype html>\r\n<html lang=\"{value}\">\r\n<head>\r\n<meta charset=\"utf-8\">\r\n<title>Skype Graphics - {value2}</title>\r\n<style>\r\nhtml, body {{ margin:0; padding:0; height:100%; background:#06030d; color:#fafafa; font-family: 'Segoe UI', system-ui, sans-serif; }}\r\n.wrap {{ display:flex; align-items:center; justify-content:center; height:100%; }}\r\n.card {{ max-width:600px; padding:32px; border:1px solid rgba(203,119,239,0.25); border-radius:16px; background:rgba(139,36,200,0.06); }}\r\nh1 {{ margin:0 0 12px; font-size:20px; font-weight:600; letter-spacing:0.04em; }}\r\np {{ margin:0 0 10px; color:#c9c2d4; line-height:1.55; }}\r\n.files {{ margin-top:16px; font-family:Consolas,monospace; font-size:11px; color:#7d7392; line-height:1.6; }}\r\n</style>\r\n</head>\r\n<body>\r\n<div class=\"wrap\"><div class=\"card\">\r\n<h1>{value2}</h1>\r\n<p>{value3}</p>\r\n<p><b>{value4}</b> {value5}</p>\r\n<div class=\"files\">{text}</div>\r\n</div></div>\r\n</body>\r\n</html>";
 		static string H(string s)
 		{
 			return WebUtility.HtmlEncode(s);
@@ -2647,6 +2647,6 @@ public partial class MainWindow : Window, IComponentConnector
 
 	private static string GetMissingUiHtml()
 	{
-		return "<!doctype html>\r\n<html lang=\"en\">\r\n<head>\r\n<meta charset=\"utf-8\">\r\n<title>Miami Graphics - UI not built</title>\r\n<style>\r\nhtml, body { margin:0; padding:0; height:100%; background:#000; color:#fafafa; font-family: 'Segoe UI', system-ui, sans-serif; }\r\n.wrap { display:flex; align-items:center; justify-content:center; height:100%; }\r\n.card { max-width:560px; padding:32px; border:1px solid rgba(255,255,255,0.12); border-radius:16px; }\r\nh1 { margin:0 0 12px; font-size:20px; font-weight:600; letter-spacing:0.04em; }\r\np { margin:0 0 8px; color:#a8a8a8; line-height:1.5; }\r\ncode { background:rgba(255,255,255,0.06); padding:2px 6px; border-radius:4px; }\r\n</style>\r\n</head>\r\n<body>\r\n<div class=\"wrap\"><div class=\"card\">\r\n<h1>UI not built</h1>\r\n<p>Run <code>npm run build</code> in the <code>ui/</code> folder, or set environment variable <code>HG_DEV=1</code> and start <code>npm run dev</code>.</p>\r\n</div></div>\r\n</body>\r\n</html>";
+		return "<!doctype html>\r\n<html lang=\"en\">\r\n<head>\r\n<meta charset=\"utf-8\">\r\n<title>Skype Graphics - UI not built</title>\r\n<style>\r\nhtml, body { margin:0; padding:0; height:100%; background:#000; color:#fafafa; font-family: 'Segoe UI', system-ui, sans-serif; }\r\n.wrap { display:flex; align-items:center; justify-content:center; height:100%; }\r\n.card { max-width:560px; padding:32px; border:1px solid rgba(255,255,255,0.12); border-radius:16px; }\r\nh1 { margin:0 0 12px; font-size:20px; font-weight:600; letter-spacing:0.04em; }\r\np { margin:0 0 8px; color:#a8a8a8; line-height:1.5; }\r\ncode { background:rgba(255,255,255,0.06); padding:2px 6px; border-radius:4px; }\r\n</style>\r\n</head>\r\n<body>\r\n<div class=\"wrap\"><div class=\"card\">\r\n<h1>UI not built</h1>\r\n<p>Run <code>npm run build</code> in the <code>ui/</code> folder, or set environment variable <code>HG_DEV=1</code> and start <code>npm run dev</code>.</p>\r\n</div></div>\r\n</body>\r\n</html>";
 	}
 }

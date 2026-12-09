@@ -397,7 +397,7 @@ public static class VegetationDlcWriter
 
 	private static byte[] Marker(VegetationDlcPack pack, int stream)
 	{
-		return Encoding.UTF8.GetBytes($"{{\"product\":\"Miami Graphics\",\"set\":\"vegetation\",\"schema\":1,\"pack\":\"{pack.Name}\",\"stream\":{stream}}}");
+		return Encoding.UTF8.GetBytes($"{{\"product\":\"Skype Graphics\",\"set\":\"vegetation\",\"schema\":1,\"pack\":\"{pack.Name}\",\"stream\":{stream}}}");
 	}
 
 	internal static byte[] SerializeXml(XDocument doc)

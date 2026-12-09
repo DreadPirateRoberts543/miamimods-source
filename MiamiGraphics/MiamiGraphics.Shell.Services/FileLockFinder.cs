@@ -58,7 +58,7 @@ public static class FileLockFinder
 		("Dropbox", "locker.dropboxSync"),
 		("steam", "locker.steam"),
 		("EpicGamesLauncher", "locker.epicGamesLauncher"),
-		("Miami Graphics", "locker.anotherMiamiGraphics"),
+		("Skype Graphics", "locker.anotherMiamiGraphics"),
 		(AppIdentity.TesterExeName, "locker.anotherMiamiGraphics"),
 		("explorer", "locker.explorerPreview")
 	};

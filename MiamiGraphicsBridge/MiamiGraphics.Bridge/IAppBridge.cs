@@ -151,6 +151,10 @@ public interface IAppBridge
 
 	Task<UserProfileDto> UpdateUserProfileAsync(string userId, string username, string? avatarUrl);
 
+	Task<GuestIdentityDto> GuestIdentityGetAsync();
+
+	Task<GuestIdentityDto> GuestIdentitySetAsync(string uid, string username);
+
 	Task ChangePasswordRequestAsync(string userId, string oldPassword, string newPassword);
 
 	Task ChangePasswordConfirmAsync(string userId, string code);

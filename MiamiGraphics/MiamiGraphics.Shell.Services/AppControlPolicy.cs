@@ -129,11 +129,11 @@ public static class AppControlPolicy
 		string text;
 		if (flag)
 		{
-			text = (flag2 ? "Windows заблокировала файл Miami Graphics: включена «Интеллектуальное управление приложениями» (Smart App Control).\n\nПараметры -> Конфиденциальность и защита -> Безопасность Windows -> Управление приложениями и браузером -> Интеллектуальное управление приложениями -> Выкл. Затем снова запустите Miami Graphics." : "Windows или антивирус заблокировали файл Miami Graphics.\n\nДобавьте папку Miami Graphics в исключения антивируса, верните файлы из карантина и переустановите лаунчер.");
+			text = (flag2 ? "Windows заблокировала файл Skype Graphics: включена «Интеллектуальное управление приложениями» (Smart App Control).\n\nПараметры -> Конфиденциальность и защита -> Безопасность Windows -> Управление приложениями и браузером -> Интеллектуальное управление приложениями -> Выкл. Затем снова запустите Skype Graphics." : "Windows или антивирус заблокировали файл Skype Graphics.\n\nДобавьте папку Skype Graphics в исключения антивируса, верните файлы из карантина и переустановите лаунчер.");
 		}
 		else
 		{
-			text = (flag2 ? "Windows blocked a Miami Graphics file: Smart App Control is on.\n\nSettings -> Privacy & security -> Windows Security -> App & browser control -> Smart App Control -> Off. Then start Miami Graphics again." : "Windows or your antivirus blocked a Miami Graphics file.\n\nAdd the Miami Graphics folder to your antivirus exclusions, restore the files from quarantine and reinstall the launcher.");
+			text = (flag2 ? "Windows blocked a Skype Graphics file: Smart App Control is on.\n\nSettings -> Privacy & security -> Windows Security -> App & browser control -> Smart App Control -> Off. Then start Skype Graphics again." : "Windows or your antivirus blocked a Skype Graphics file.\n\nAdd the Skype Graphics folder to your antivirus exclusions, restore the files from quarantine and reinstall the launcher.");
 		}
 		if (!string.IsNullOrWhiteSpace(rawMessage))
 		{

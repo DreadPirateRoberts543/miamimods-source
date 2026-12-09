@@ -480,7 +480,7 @@ public static class PedPreviewGlbWriter
 			jsonObject["asset"] = new JsonObject
 			{
 				["version"] = "2.0",
-				["generator"] = "Miami Graphics PedPreviewGlbWriter"
+				["generator"] = "Skype Graphics PedPreviewGlbWriter"
 			};
 			jsonObject["scene"] = 0;
 			jsonObject["scenes"] = new JsonArray(new JsonNode[1]

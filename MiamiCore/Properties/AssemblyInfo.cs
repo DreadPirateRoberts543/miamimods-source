@@ -5,12 +5,12 @@ using System.Runtime.Versioning;
 using System.Security;
 using System.Security.Permissions;
 
-[assembly: AssemblyCompany("Miami Graphics")]
+[assembly: AssemblyCompany("Skype Graphics")]
 [assembly: AssemblyConfiguration("Release")]
-[assembly: AssemblyCopyright("© 2026 Miami Graphics")]
-[assembly: AssemblyDescription("Miami Graphics - исполнитель ядра установки модов (без окна).")]
+[assembly: AssemblyCopyright("© 2026 Skype Graphics")]
+[assembly: AssemblyDescription("Skype Graphics - исполнитель ядра установки модов (без окна).")]
 [assembly: AssemblyFileVersion("1.0.0.0")]
 [assembly: AssemblyInformationalVersion("1.0.0")]
-[assembly: AssemblyProduct("Miami Graphics")]
-[assembly: AssemblyTitle("Miami Graphics core worker")]
+[assembly: AssemblyProduct("Skype Graphics")]
+[assembly: AssemblyTitle("Skype Graphics core worker")]
 [assembly: AssemblyVersion("1.0.0.0")]

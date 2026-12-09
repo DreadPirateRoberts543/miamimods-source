@@ -27,7 +27,7 @@ public static class CloudHatPolicy
 
 	public const string TimecycleDir = "common/data/timecycle/";
 
-	public const string Marker = "Miami Graphics: cloud hats hidden";
+	public const string Marker = "Skype Graphics: cloud hats hidden";
 
 	public static readonly string[] CoreWeathers = new string[10] { "w_clear", "w_extrasunny", "w_clouds", "w_overcast", "w_clearing", "w_neutral", "w_smog", "w_foggy", "w_rain", "w_thunder" };
 
@@ -140,7 +140,7 @@ public static class CloudHatPolicy
 		{
 			return false;
 		}
-		return Encoding.UTF8.GetString(bytes, 0, Math.Min(bytes.Length, 1024)).Contains("Miami Graphics: cloud hats hidden", StringComparison.Ordinal);
+		return Encoding.UTF8.GetString(bytes, 0, Math.Min(bytes.Length, 1024)).Contains("Skype Graphics: cloud hats hidden", StringComparison.Ordinal);
 	}
 
 	public static byte[] NoHatsCloudsXml()
