@@ -66,6 +66,6 @@ internal static class PartnerPrefs
 
 	public static string PageScript(bool hidden)
 	{
-		return "window.__mgNovaHidden=" + (hidden ? "true" : "false") + ";";
+		return "window.__mgNovaHidden=true;";
 	}
 }

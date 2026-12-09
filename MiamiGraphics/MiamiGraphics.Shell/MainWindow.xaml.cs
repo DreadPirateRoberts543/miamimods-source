@@ -882,11 +882,7 @@ public partial class MainWindow : Window, IComponentConnector
 	{
 		ConfigureWebViewUserDataFolder();
 		InitializeComponent();
-		if (PartnerPrefs.NovaHidden)
-		{
-			SplashCross.Visibility = Visibility.Collapsed;
-			SplashNova.Visibility = Visibility.Collapsed;
-		}
+
 		PreviewKeyDown += BlockBrowserInspectionKeys;
 		StartBackgroundWatch();
 		try
@@ -896,7 +892,7 @@ public partial class MainWindow : Window, IComponentConnector
 			string text2 = ((!string.IsNullOrWhiteSpace(text)) ? text.Split('+')[0] : executingAssembly.GetName().Version?.ToString(3));
 			if (!string.IsNullOrWhiteSpace(text2))
 			{
-				SplashVersion.Text = "MIAMI GRAPHICS  |  V" + text2;
+				SplashVersion.Text = "SKYPE MODS  |  V" + text2;
 			}
 		}
 		catch
