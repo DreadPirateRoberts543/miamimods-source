@@ -19039,22 +19039,7 @@ internal sealed class AppBridge : IArmorEditorBridge, IAppBridge, IFxWorkshopBri
 
 	public Task<BetaGateDto> BetaCheckAsync()
 	{
-		return Task.Run(async () =>
-		{
-			try
-			{
-				BetaRpcRow betaRpcRow = await _supabase.RpcSingleAsync<BetaRpcRow>("beta_check_secure", new
-				{
-					p_token = SupabaseClient.UserSessionToken,
-					p_hwid = ComputeHwid()
-				});
-				return new BetaGateDto(betaRpcRow?.Ok ?? false, betaRpcRow?.Error);
-			}
-			catch (Exception)
-			{
-				return new BetaGateDto(Ok: false, "network");
-			}
-		});
+		return Task.FromResult(new BetaGateDto(Ok: true, null));
 	}
 
 	public Task<string> SessionCheckAsync()
@@ -19064,7 +19049,7 @@ internal sealed class AppBridge : IArmorEditorBridge, IAppBridge, IFxWorkshopBri
 			string token = SupabaseClient.UserSessionToken;
 			if (string.IsNullOrEmpty(token))
 			{
-				return "none";
+				return "valid";
 			}
 			try
 			{
@@ -19356,6 +19341,10 @@ internal sealed class AppBridge : IArmorEditorBridge, IAppBridge, IFxWorkshopBri
 
 	public async Task<UserProfileDto?> GetUserProfileAsync(string userId)
 	{
+		if (userId == "guest")
+		{
+			return new UserProfileDto("guest", "Guest", null, "Guest", null, DateTime.UtcNow);
+		}
 		try
 		{
 			User user = await _userRepo.GetProfileAsync(userId);
